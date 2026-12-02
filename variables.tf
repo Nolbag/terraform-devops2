@@ -7,7 +7,7 @@ variable "project_name" {
 variable "instance_type" {
   description = "EC2 instance type for the Launch Template"
   type        = string
-  default     = "t2.micro"
+  default     = "t2.nano"
 }
 
 variable "subnet_cidrs" {
